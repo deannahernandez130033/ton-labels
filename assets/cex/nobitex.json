@@ -26,5 +26,33 @@
         "tags": [],
         "submittedBy": "ziga",
         "submissionTimestamp": "2024-11-25T20:24:29Z"
+    },
+    {
+        "address": "EQDK2JiyAKCTTuQWwgObvz9dfxoyMXKHWzwZ03im9UD3sSze",
+        "label": "nobitex",
+        "organization": "nobitex",
+        "category": "CEX",
+        "image": "",
+        "source": "datalake-test.cex_labels_20241116",
+        "description": "",
+        "comment": "",
+        "proof": "",
+        "tags": [],
+        "submittedBy": "ziga",
+        "submissionTimestamp": "2024-12-12T10:09:26Z"
+    },
+    {
+        "address": "EQBdWoMOSCFHkfSrU1KQDGJNO_88Xv1jAZaxgBWOt4mZD1Rc",
+        "label": "nobitex",
+        "organization": "nobitex",
+        "category": "CEX",
+        "image": "",
+        "source": "datalake-test.cex_labels_20241116",
+        "description": "",
+        "comment": "",
+        "proof": "",
+        "tags": [],
+        "submittedBy": "ziga",
+        "submissionTimestamp": "2024-12-12T10:09:26Z"
     }
 ]
